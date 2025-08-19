@@ -1,0 +1,11 @@
+.header {
+  background-color: darkgreen;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: bold;
+}

@@ -1,0 +1,39 @@
+.main-container {
+  background-color: #d4edda; /* light green */
+  border: 2px solid darkgreen;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  text-align: center;
+}
+
+.main-container h2 {
+  color: darkgreen;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.main-container p {
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.dropdown {
+  padding: 8px;
+  margin: 10px;
+  border-radius: 6px;
+  border: 1px solid darkgreen;
+}
+
+.flower-list {
+  list-style-type: circle;
+  padding-left: 0;
+}
+
+.flower-list li {
+  color: darkgreen;
+  font-weight: bold;
+  margin: 5px 0;
+}
